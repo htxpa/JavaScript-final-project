@@ -7,6 +7,14 @@
 body {
   font-family: "Geist", sans-serif;
   font-weight: 300;
+  margin: 0;
+  padding: 0;
+  background-image: 
+    linear-gradient(120deg, #b1dffddc, #ffffffda),
+    url("./assets/bg-movie-blur.png");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;  
 }
 
 /*
@@ -36,6 +44,10 @@ nav {
   justify-content: flex-start;
 }
 
+.logo__img {
+  width: 34px;
+}
+
 .logo__title span {
   font-weight: 500;
 }
@@ -60,6 +72,13 @@ nav {
   width: 380px;
 }
 
+.search-form {
+  grid-column: 2;
+  justify-self: center;
+  display: flex;
+  gap: 8px;
+}
+
 .search-form__input:hover {
   border: 2px solid #00b5c7;
 }
@@ -67,4 +86,29 @@ nav {
 .search-form__input:focus {
   outline: none;
   border: 2px solid #00ff2a;
+}
+
+.search-form__button {
+  position: absolute;
+  right: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding: 6px;
+  cursor: pointer;
+  border-radius: 50%;
+  background-color: transparent;
+  border: none;
+  color: #333;
+  transition: all 0.3s ease;
+}
+
+.search-form__button:hover {
+  background-color: #b8d5dd;
+}
+
+.search-form__icon {
+  width: 18px;
+  height: 18px;
+  pointer-events: none;
 }
